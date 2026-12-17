@@ -40,8 +40,8 @@ const abhishek = {
   work: {
     current: "Software Engineer @ IIT Kharagpur (SETU)",
     previous: {
-      1: "ASE @ TCS Ltd. (Oct. 2024 – Oct. 2026)",
-      2: "VT @ Netaji Vidyapith, Kailashahar",
+      1. ASE @ TCS Ltd. (Oct. 2024 – Oct. 2026),
+      2. VT @ Netaji Vidyapith, Kailashahar,
     },
   },
   education: [
