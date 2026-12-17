@@ -30,11 +30,18 @@
 ```ts
 const abhishek = {
   handle: "TheBinaryNumberSystem",
-  role: "Full-Stack Developer",
-  focus: ["Next.js (App Router)", "React", "TypeScript", "Node.js", "Auth & Security"],
+  role: "Full-Stack Developer | Quality Engineer | Software Engineer",
+  focus: [
+    "Next.js (App Router)",
+    "React",
+    "TypeScript",
+    "Node.js",
+    "Auth & Security",
+  ],
   databases: ["PostgreSQL (Neon)", "MongoDB", "Firebase"],
-  portfolio: "https://abhishekgoswamiportfolio.vercel.app",
-  currentlyExploring: "Modern full-stack architectures, Prisma ORM & clean UI motion",
+  portfolio: "https://my-solid-portfolios-blond.vercel.app",
+  currentlyExploring:
+    "Modern full-stack architectures, Prisma ORM & clean UI motion",
 };
 ```
 
@@ -105,9 +112,9 @@ const abhishek = {
   <img src="https://streak-stats.demolab.com?user=TheBinaryNumberSystem&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=22d3ee&currStreakLabel=38bdf8" alt="GitHub Streak" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TheBinaryNumberSystem&bg_color=0d1117&color=94a3b8&line=38bdf8&point=22d3ee&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
-</p>
+</p> -->
 
 <p align="center">
   <img width="100%" src="./assets/binary-divider.svg" alt="" />
