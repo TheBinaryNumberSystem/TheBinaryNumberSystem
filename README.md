@@ -33,20 +33,24 @@
 ```ts
 const abhishek = {
   handle: "TheBinaryNumberSystem",
-  currentRole: "Software Engineer @ IIT Kharagpur (SETU)",
-  previousRole:
-    "Assistant System Engineer / QA Engineer @ TCS (Oct 2024 – Oct 2026)",
-  education: "B.Tech in Computer Science & Engineering (TIT Agartala)",
-  coreFocus: [
-    "Full-Stack Web Engineering (Next.js, React, TypeScript, Node.js)",
-    "Role-Based Access Control (RBAC) & Enterprise Admin Systems",
-    "AI-Driven QA, MCP Workflows & Browser Test Automation",
+  location: {
+    current: "IIT Kharagpur, West Bengal",
+    home: "Tripura, India",
+  },
+  work: {
+    current: "Software Engineer @ IIT Kharagpur (SETU)",
+    previous: "ASE @ TCS Ltd. (Oct. 2024 – Oct. 2026)",
+  },
+  education: [
+    "B.Tech in CSE — TIT, Agartala",
+    "Diploma in ECE — NTDP, Dharmanagar",
   ],
-  databasesAndData: ["PostgreSQL (Neon)", "MongoDB", "Redis", "SQL"],
-  portfolio:
-    "[https://abhishekgoswamiportfolio.vercel.app](https://abhishekgoswamiportfolio.vercel.app)",
-  currentlyBuilding:
-    "Admin & user management modules for SETU @ IIT KGP + full-stack web apps",
+  interests: [
+    "AI-Driven Software Development",
+    "AI-Driven QA & Automation",
+    "Travel & Side Projects",
+  ],
+  portfolio: "https://my-solid-portfolios-blond.vercel.app",
 };
 ```
 
