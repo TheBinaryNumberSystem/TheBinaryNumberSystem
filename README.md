@@ -6,7 +6,7 @@
 <!-- Animated Typing Subheader -->
 <p align="center">
   <a href="https://abhishekgoswamiportfolio.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Hey+there%2C+I'm+Abhishek+Goswami+(%40TheBinaryNumberSystem);Crafting+Full-Stack+Web+Apps+with+Next.js%2C+React+%26+TypeScript;Building+Secure+Auth%2C+APIs+%26+Scalable+Backends" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Hey+there%2C+I'm+Abhishek+Goswami+(%40TheBinaryNumberSystem);Software+Engineer+%40+IIT+Kharagpur+(SETU+Platform);Full-Stack+Web+Apps+%7C+RBAC+%7C+AI-Driven+QA+%26+Automation" alt="Typing Animation" />
   </a>
 </p>
 
@@ -14,6 +14,9 @@
 <p align="center">
   <a href="https://abhishekgoswamiportfolio.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-abhishekgoswamiportfolio.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/goswami-abhishek" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-goswami--abhishek-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
   </a>
   <a href="https://github.com/TheBinaryNumberSystem?tab=repositories" target="_blank">
     <img src="https://img.shields.io/badge/Repositories-Explore_Code-0f172a?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub Repositories" />
@@ -30,18 +33,20 @@
 ```ts
 const abhishek = {
   handle: "TheBinaryNumberSystem",
-  role: "Full-Stack Developer | Quality Engineer | Software Engineer",
-  focus: [
-    "Next.js (App Router)",
-    "React",
-    "TypeScript",
-    "Node.js",
-    "Auth & Security",
+  currentRole: "Software Engineer @ IIT Kharagpur (SETU)",
+  previousRole:
+    "Assistant System Engineer / QA Engineer @ TCS (Oct 2024 – Oct 2026)",
+  education: "B.Tech in Computer Science & Engineering (TIT Agartala)",
+  coreFocus: [
+    "Full-Stack Web Engineering (Next.js, React, TypeScript, Node.js)",
+    "Role-Based Access Control (RBAC) & Enterprise Admin Systems",
+    "AI-Driven QA, MCP Workflows & Browser Test Automation",
   ],
-  databases: ["PostgreSQL (Neon)", "MongoDB", "Firebase"],
-  portfolio: "https://my-solid-portfolios-blond.vercel.app",
-  currentlyExploring:
-    "Modern full-stack architectures, Prisma ORM & clean UI motion",
+  databasesAndData: ["PostgreSQL (Neon)", "MongoDB", "Redis", "SQL"],
+  portfolio:
+    "[https://abhishekgoswamiportfolio.vercel.app](https://abhishekgoswamiportfolio.vercel.app)",
+  currentlyBuilding:
+    "Admin & user management modules for SETU @ IIT KGP + full-stack web apps",
 };
 ```
 
