@@ -5,14 +5,14 @@
 
 <!-- Animated Typing Subheader -->
 <p align="center">
-  <a href="https://abhishekgoswamiportfolio.vercel.app">
+  <a href="https://my-solid-portfolios-blond.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Hey+there%2C+I'm+Abhishek+Goswami+(%40TheBinaryNumberSystem);Software+Engineer+%40+IIT+Kharagpur+(SETU+Platform);Full-Stack+Web+Apps+%7C+RBAC+%7C+AI-Driven+QA+%26+Automation" alt="Typing Animation" />
   </a>
 </p>
 
 <!-- Social Links & Profile Counter -->
 <p align="center">
-  <a href="https://abhishekgoswamiportfolio.vercel.app" target="_blank">
+  <a href="https://my-solid-portfolios-blond.vercel.app" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-abhishekgoswamiportfolio.vercel.app-0f172a?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/goswami-abhishek" target="_blank">
