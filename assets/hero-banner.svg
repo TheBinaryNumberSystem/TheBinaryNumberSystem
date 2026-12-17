@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Abhishek Goswami - TheBinaryNumberSystem">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0a1628" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.18" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.25" />
+    </linearGradient>
+
+    <radialGradient id="glowSpot" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="1196" height="276" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      fill: #f8fafc;
+      letter-spacing: -0.5px;
+    }
+    .handle {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #38bdf8;
+      letter-spacing: 1px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 500;
+      fill: #94a3b8;
+    }
+    .pill-text {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #cbd5e1;
+    }
+    .bin {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      fill: #38bdf8;
+    }
+    .cursor {
+      animation: blink 1.1s steps(2, start) infinite;
+    }
+    .pulse-slow {
+      animation: pulseGlow 4.5s ease-in-out infinite;
+    }
+    .float-a {
+      animation: floatUp 6s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatDown 7s ease-in-out infinite;
+    }
+    .wave-move {
+      animation: waveSlide 9s ease-in-out infinite alternate;
+    }
+    .scan-line {
+      stroke-dasharray: 180 1020;
+      animation: trace 5s linear infinite;
+    }
+
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulseGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0px); opacity: 0.16; }
+      50% { transform: translateY(-10px); opacity: 0.38; }
+    }
+    @keyframes floatDown {
+      0%, 100% { transform: translateY(0px); opacity: 0.14; }
+      50% { transform: translateY(10px); opacity: 0.34; }
+    }
+    @keyframes waveSlide {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-45px); }
+    }
+    @keyframes trace {
+      0% { stroke-dashoffset: 1200; }
+      100% { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#bgGrad)" />
+
+    <!-- Subtle Ambient Glows -->
+    <circle cx="240" cy="95" r="220" fill="url(#glowSpot)" class="pulse-slow" />
+    <circle cx="980" cy="180" r="240" fill="url(#glowSpot)" class="pulse-slow" />
+
+    <!-- Subtle Tech Grid -->
+    <g stroke="#1e293b" stroke-width="1" opacity="0.35">
+      <line x1="0" y1="70" x2="1200" y2="70" />
+      <line x1="0" y1="140" x2="1200" y2="140" />
+      <line x1="0" y1="210" x2="1200" y2="210" />
+      <line x1="200" y1="0" x2="200" y2="280" />
+      <line x1="400" y1="0" x2="400" y2="280" />
+      <line x1="600" y1="0" x2="600" y2="280" />
+      <line x1="800" y1="0" x2="800" y2="280" />
+      <line x1="1000" y1="0" x2="1000" y2="280" />
+    </g>
+
+    <!-- Floating Binary Stream (TheBinaryNumberSystem motif) -->
+    <g class="float-a">
+      <text x="64" y="54" class="bin">01000001</text>
+      <text x="1030" y="62" class="bin">10110010</text>
+      <text x="910" y="135" class="bin">01101110</text>
+      <text x="120" y="230" class="bin">11001010</text>
+    </g>
+    <g class="float-b">
+      <text x="965" y="198" class="bin">01010100</text>
+      <text x="820" y="48" class="bin">11100011</text>
+      <text x="1085" y="128" class="bin">00101101</text>
+      <text x="58" y="152" class="bin">10011001</text>
+    </g>
+
+    <!-- Animated Bottom Waves -->
+    <g class="wave-move">
+      <path d="M0,232 C220,192 420,268 660,224 C900,180 1060,252 1260,218 L1260,285 L0,285 Z" fill="url(#waveGrad1)" />
+      <path d="M0,248 C260,275 480,205 740,242 C960,272 1120,215 1260,245 L1260,285 L0,285 Z" fill="url(#waveGrad2)" />
+    </g>
+
+    <!-- Top Animated Tracer Line -->
+    <line x1="20" y1="2" x2="1180" y2="2" stroke="url(#accentGrad)" stroke-width="3" class="scan-line" />
+
+    <!-- Center Content -->
+    <g transform="translate(600, 0)" text-anchor="middle">
+      <!-- Terminal Handle Badge -->
+      <rect x="-152" y="42" width="304" height="30" rx="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <text x="0" y="62" class="handle">&gt;_ @TheBinaryNumberSystem<tspan class="cursor">_</tspan></text>
+
+      <!-- Main Name -->
+      <text x="0" y="132" class="title">Abhishek Goswami</text>
+
+      <!-- Subtitle -->
+      <text x="0" y="168" class="subtitle">Full-Stack Developer  •  Building Modern Web &amp; Scalable Systems</text>
+
+      <!-- Accent Pill Row -->
+      <g transform="translate(0, 196)">
+        <rect x="-258" y="0" width="116" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+        <text x="-200" y="18" class="pill-text">Next.js / React</text>
+
+        <rect x="-130" y="0" width="120" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+        <text x="-70" y="18" class="pill-text">TypeScript / JS</text>
+
+        <rect x="2" y="0" width="122" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+        <text x="63" y="18" class="pill-text">Node.js / Express</text>
+
+        <rect x="136" y="0" width="122" height="28" rx="8" fill="#111827" stroke="#334155" stroke-width="1" />
+        <text x="197" y="18" class="pill-text">Postgres / Mongo</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="278" rx="18" fill="none" stroke="#1e293b" stroke-width="2" />
+</svg>
