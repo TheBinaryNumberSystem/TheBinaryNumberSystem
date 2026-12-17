@@ -77,7 +77,7 @@ const abhishek = {
   <tr>
     <td width="50%" valign="top">
       <h3>🔐 <a href="https://github.com/TheBinaryNumberSystem/NextGen-Auth">NextGen-Auth</a></h3>
-      <p>Production-grade authentication system built with <strong>Next.js 16</strong>, <strong>Auth.js v5</strong>, <strong>Prisma</strong>, and <strong>Neon Postgres</strong> — featuring OAuth, 2FA OTPs, RBAC, and email verification in both JS &amp; TS editions.</p>
+      <p>Production-grade authentication system built with <strong>Next.js 16</strong>, <strong>Auth.js v5</strong>, <strong>Prisma</strong>, and <strong>Neon Postgres</strong> — featuring OAuth, 2FA OTPs, RBAC, and email verification (JS &amp; TS).</p>
       <p>
         <a href="https://nextgen-authjs-js.vercel.app"><img src="https://img.shields.io/badge/Live_JS-Vercel-0f172a?style=flat-square&logo=vercel&logoColor=38bdf8" alt="NextGen Auth JS" /></a>
         <a href="https://nextgen-authjs-ts.vercel.app"><img src="https://img.shields.io/badge/Live_TS-Vercel-0f172a?style=flat-square&logo=vercel&logoColor=818cf8" alt="NextGen Auth TS" /></a>
@@ -85,7 +85,7 @@ const abhishek = {
     </td>
     <td width="50%" valign="top">
       <h3>🏡 <a href="https://github.com/TheBinaryNumberSystem/dEstate-real-estate-app">dEstate</a></h3>
-      <p>Full-stack real estate marketplace built with <strong>React 19</strong>, <strong>Redux Toolkit</strong>, <strong>Express 5</strong>, <strong>MongoDB</strong>, and <strong>Firebase Storage</strong> — featuring Fuse.js fuzzy search, multi-filter discovery, and OTP resets.</p>
+      <p>Full-stack real estate marketplace built with <strong>React 19</strong>, <strong>Redux Toolkit</strong>, <strong>Express 5</strong>, <strong>MongoDB</strong>, and <strong>Firebase Storage</strong> — with Fuse.js fuzzy search, filters, and OTP resets.</p>
       <p>
         <a href="https://github.com/TheBinaryNumberSystem/dEstate-real-estate-app"><img src="https://img.shields.io/badge/Stack-MERN_%2B_Firebase-0f172a?style=flat-square&logo=mongodb&logoColor=22c55e" alt="dEstate Stack" /></a>
       </p>
@@ -94,7 +94,7 @@ const abhishek = {
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 <a href="https://github.com/TheBinaryNumberSystem/myPortfolio">Developer Portfolio</a></h3>
-      <p>Personal multi-page developer portfolio crafted with <strong>Next.js</strong>, <strong>Tailwind CSS</strong>, and <strong>Framer Motion</strong> — featuring route transitions, animated typography, and interactive project &amp; blog showcases.</p>
+      <p>Personal multi-page developer portfolio crafted with <strong>Next.js</strong>, <strong>Tailwind CSS</strong>, and <strong>Framer Motion</strong> — featuring route transitions, animated typography, and interactive project showcases.</p>
       <p>
         <a href="https://abhishekgoswamiportfolio.vercel.app"><img src="https://img.shields.io/badge/Live_Site-Visit-0f172a?style=flat-square&logo=vercel&logoColor=38bdf8" alt="Portfolio Live" /></a>
       </p>
